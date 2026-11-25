@@ -1,18 +1,6 @@
 # taller_parcial2
 
 
-
-## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
 ```
 cd existing_repo
 git remote add origin https://gitlab.com/dciu-uv/taller_parcial2.git
@@ -20,74 +8,94 @@ git branch -M main
 git push -uf origin main
 ```
 
-## Integrate with your tools
+# TALLER PARCIAL 2
+## Diseño de Contenido para Interfaces de Usuario
 
-* [Set up project integrations](https://gitlab.com/dciu-uv/taller_parcial2/-/settings/integrations)
+**Universidad del Valle – Sede Norte**  
+**Facultad de Ingeniería**  
+**Escuela de Ingeniería de Sistemas y Computación**  
+**Tecnología en Desarrollo de Software**
 
-## Collaborate with your team
+---
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+## 1. Objetivo
 
-## Test and Deploy
+Diseñar la presentación visual de un sitio web institucional para una empresa de transporte terrestre, aplicando principios de Diseño Centrado en el Usuario (DCU), experiencia de usuario (UX), accesibilidad y colorimetría. El estudiante deberá convertir una estructura HTML ya construida en una interfaz coherente, legible, navegable y adaptable.
 
-Use the built-in continuous integration in GitLab.
+## 2. Caso: Rutas del Valle
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+Rutas del Valle es una empresa de transporte de pasajeros que conecta municipios del norte del Cauca y el sur del Valle del Cauca. Ofrece transporte intermunicipal, empresarial y especial/turístico.
 
-***
+La empresa desea contar con un sitio web que permita conocer quiénes son, consultar su misión y visión, y establecer contacto para solicitar información sobre rutas y servicios.
 
-# Editing this README
+El público potencial incluye estudiantes, trabajadores, familias, turistas, representantes de empresas y personas que requieren información clara antes de contratar o utilizar un servicio de transporte.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## 3. Entregables
 
-## Suggestions for a good README
+A partir de los archivos HTML entregados, el estudiante debe crear por cuenta propia los archivos CSS y JavaScript que considere necesarios. No debe reemplazar el contenido ni crear páginas adicionales.
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+El objetivo central es diseñar la interfaz, no desarrollar un sistema de reservas ni conectar el formulario a un servidor.
 
-## Name
-Choose a self-explaining name for your project.
+### Actividades por desarrollar
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+1. Crear una hoja de estilos CSS externa y vincularla correctamente en las cuatro páginas.
+2. Definir una paleta cromática justificada: color primario, secundario, color de acento, fondos, texto y estados (éxito, advertencia o error, si se utilizan).
+3. Aplicar criterios de colorimetría: armonía, contraste, jerarquía visual, consistencia y uso moderado del color.
+4. Seleccionar una tipografía legible y establecer una jerarquía para títulos, subtítulos, párrafos, enlaces, etiquetas y botones.
+5. Diseñar un sistema visual consistente: encabezado, navegación, contenido, imágenes, formularios y pie de página.
+6. Diferenciar visualmente el enlace de la página actual y ofrecer estados perceptibles para los elementos interactivos (CTA).
+7. Organizar el contenido con espaciado, alineación, agrupación y jerarquía que faciliten el recorrido de lectura.
+8. Adaptar la interfaz a pantallas de escritorio, tabletas y teléfonos mediante diseño responsive.
+9. Revisar que las imágenes sean pertinentes y que cada una tenga un texto alternativo `alt` descriptivo, útil y no redundante.
+10. Mejorar la experiencia del formulario: etiquetas visibles, campos fáciles de identificar, instrucciones y estados de interacción comprensibles.
+11. Si incorpora JavaScript, usarlo solo para mejorar una interacción real (por ejemplo, menú móvil o validación complementaria), sin reemplazar la validación HTML.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## 4. Requisitos
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- **Claridad:** La persona debe comprender rápidamente qué ofrece la empresa y cómo encontrar la información.
+- **Consistencia:** Los colores, tipografías, botones, navegación y patrones deben conservar el mismo comportamiento en las cuatro páginas.
+- **Jerarquía:** Los elementos más importantes deben destacar sin competir entre sí.
+- **Accesibilidad:** Debe existir contraste suficiente entre texto y fondo; no se debe comunicar información únicamente mediante color.
+- **Navegación:** El menú debe ser visible, comprensible y permitir llegar a todas las páginas desde cualquier vista.
+- **Diseño adaptable:** El contenido debe reorganizarse sin desbordamientos ni necesidad de desplazamiento horizontal en pantallas pequeñas.
+- **Prevención de errores:** Los campos del formulario deben tener etiquetas e indicaciones claras; los campos obligatorios deben identificarse.
+- **Retroalimentación:** Los controles interactivos deben mostrar estados visibles de foco, interacción y desactivación cuando corresponda.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## 5. Colorimetría
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+No existe una única paleta obligatoria. La selección debe responder a la identidad que usted proponga para una empresa de transporte y a las necesidades de lectura y orientación de sus usuarios.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+Se debe entregar una breve justificación de la paleta elegida.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+### Consideraciones
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+- Identificar el significado y la función de cada color dentro de la interfaz.
+- Evitar utilizar demasiados colores saturados o asignar el mismo nivel de importancia a todos los elementos.
+- No usar solo rojo y verde para comunicar estados; acompañar el color con texto, iconos o etiquetas.
+- Verificar que los enlaces y botones se distingan del texto normal y que el foco del teclado sea visible.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## 6. Criterios de evaluación
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+| Criterio | Qué se observa | Peso |
+|---|---|---:|
+| Colorimetría y contraste | Paleta coherente, jerarquía, contraste y uso funcional del color. | 20 % |
+| Consistencia visual | Unidad gráfica entre las cuatro páginas y componentes reutilizables. | 15 % |
+| DCU y experiencia de usuario | Claridad, organización, facilidad de uso y adecuación al público. | 20 % |
+| Accesibilidad | Alt descriptivos, etiquetas, foco visible, contraste y no depender solo del color. | 15 % |
+| Diseño responsive | Adaptación a escritorio, tableta y móvil. | 15 % |
+| Navegación e interacción | Enlaces funcionales, página activa y formulario comprensible. | 10 % |
+| Justificación de decisiones | Explicación breve y argumentada de las decisiones visuales. | 5 % |
+| **Total** | | **100 %** |
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+## 7. Preguntas de reflexión
 
-## License
-For open source projects, say how it is licensed.
+1. ¿Qué criterios utilizaste para seleccionar la paleta cromática y qué comunica?
+2. ¿Cómo verificaste que los textos tengan contraste suficiente?
+3. ¿Qué decisiones tomaste para que una persona encuentre rápidamente la información que necesita?
+4. ¿Cómo se mantiene la consistencia visual entre las cuatro páginas?
+5. ¿Qué elementos implementaste para mejorar la accesibilidad y la navegación con teclado?
+6. ¿Qué cambios realizaste para que el sitio pueda utilizarse desde un teléfono?
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+**Nota:** El desarrollo debe respetar la estructura HTML proporcionada. Los archivos CSS y JavaScript son responsabilidad del estudiante.
