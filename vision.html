@@ -1,69 +1,445 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Conoce la visión y las metas de crecimiento de Rutas del Valle.">
+
     <title>Rutas del Valle | Visión</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header>
-        <div>
-            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=240&q=80" alt="Autobús de pasajeros, imagen representativa de Rutas del Valle" width="120">
-            <p>RUTAS DEL VALLE</p>
-            <p>Conectamos destinos, acercamos personas.</p>
-        </div>
+
+    <!-- ENCABEZADO: IGUAL AL INDEX -->
+    <header class="encabezado">
+
+        <a class="marca" href="index.html" aria-label="Rutas del Valle, inicio">
+
+            <span class="marca-icono" aria-hidden="true">
+                <svg viewBox="0 0 90 60">
+                    <path d="M5 43 29 12 45 30 58 17 84 43"
+                          fill="none"
+                          stroke="#23945e"
+                          stroke-width="7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                    <path d="M7 51h76"
+                          stroke="#1d3a8a"
+                          stroke-width="7"
+                          stroke-linecap="round"/>
+
+                    <path d="M28 51 45 34 61 51"
+                          fill="none"
+                          stroke="#fff"
+                          stroke-width="5"
+                          stroke-linecap="round"/>
+                </svg>
+            </span>
+
+            <span class="marca-texto">
+                <strong>RUTAS DEL VALLE</strong>
+                <small>Conectamos destinos, acercamos personas.</small>
+            </span>
+
+        </a>
+
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="mision.html">Misión</a></li>
-                <li><a href="vision.html" aria-current="page">Visión</a></li>
-                <li><a href="contactanos.html">Contáctanos</a></li>
+                <li>
+                    <a href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="mision.html">
+                        Misión
+                    </a>
+                </li>
+
+                <li>
+                    <a href="vision.html" aria-current="page">
+                        Visión
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contactanos.html">
+                        Contáctanos
+                    </a>
+                </li>
             </ul>
         </nav>
+
     </header>
 
+
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
-        <section>
-            <h1>Nuestra visión</h1>
-            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Cordillera y carretera que representan la conexión entre territorios" width="900">
-            <p>Para el año 2032, ser reconocidos en el suroccidente colombiano como una empresa de transporte confiable, innovadora y cercana a las comunidades, destacada por la seguridad de sus operaciones, la calidad de atención y el uso responsable de la tecnología.</p>
+
+        <!-- BANNER -->
+        <section class="hero" aria-labelledby="titulo-principal">
+
+            <img
+                class="hero-imagen"
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85"
+                alt="Cordillera y paisaje natural que representan la conexión entre territorios"
+            >
+
+            <div class="hero-texto">
+
+                <h1 id="titulo-principal">
+                    Nuestra visión.
+                    <span>Avanzamos hacia nuevos destinos.</span>
+                </h1>
+
+                <p>
+                    Miramos hacia el futuro con el propósito de
+                    crecer, innovar y ofrecer mejores experiencias
+                    de movilidad a las comunidades.
+                </p>
+
+                <a class="btn" href="#vision">
+                    Conoce nuestra visión
+                    <span>y nuestras metas</span>
+                </a>
+
+            </div>
+
+            <div class="hero-puntos" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
         </section>
 
-        <section>
-            <h2>Hacia dónde queremos llegar</h2>
-            <article>
-                <h3>Ampliar la cobertura</h3>
-                <p>Conectar nuevos destinos de acuerdo con las necesidades de movilidad de las comunidades.</p>
-            </article>
-            <article>
-                <h3>Mejorar la experiencia del pasajero</h3>
-                <p>Facilitar la consulta de rutas, horarios, tarifas y canales de atención mediante información clara.</p>
-            </article>
-            <article>
-                <h3>Incorporar tecnología</h3>
-                <p>Avanzar hacia herramientas digitales para consultar servicios, gestionar solicitudes y recibir novedades.</p>
-            </article>
-            <article>
-                <h3>Fortalecer la sostenibilidad</h3>
-                <p>Promover prácticas de operación que contribuyan al uso eficiente de recursos y al cuidado del entorno.</p>
-            </article>
+
+        <!-- NUESTRA VISIÓN -->
+        <section class="quienes" aria-labelledby="titulo-vision">
+
+            <div class="quienes-foto">
+
+                <img
+                    src="img/cali.jpg"
+                    alt="Paisaje urbano y natural del suroccidente colombiano"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="quienes-texto">
+
+                <h2 id="titulo-vision">
+                    ¿Hacia dónde vamos?
+                </h2>
+
+                <p>
+                    Para el año 2032, ser reconocidos en el
+                    suroccidente colombiano como una empresa
+                    de transporte confiable, innovadora y cercana
+                    a las comunidades, destacada por la seguridad
+                    de sus operaciones, la calidad de atención
+                    y el uso responsable de la tecnología.
+                </p>
+
+                <p>
+                    Queremos crecer de manera responsable,
+                    fortaleciendo nuestros servicios y construyendo
+                    relaciones de confianza con cada pasajero.
+                </p>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Metas institucionales</h2>
-            <ol>
-                <li>Fortalecer los protocolos de seguridad vial y formación de conductores.</li>
-                <li>Implementar canales digitales de información y servicio al cliente.</li>
-                <li>Medir periódicamente la satisfacción de los pasajeros.</li>
-                <li>Establecer alianzas con organizaciones e instituciones de la región.</li>
-            </ol>
+
+        <!-- OBJETIVOS -->
+        <section class="servicios" aria-labelledby="titulo-objetivos">
+
+            <h2 id="titulo-objetivos">
+                Hacia dónde queremos llegar
+            </h2>
+
+            <div class="servicios-grid">
+
+                <!-- Objetivo 1 -->
+                <article class="tarjeta tarjeta-bus">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80"
+                        alt="Paisaje que representa nuevos destinos"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Ampliar la cobertura
+                        </h3>
+
+                        <p>
+                            Conectar nuevos destinos de acuerdo
+                            con las necesidades de movilidad
+                            de las comunidades.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Objetivo 2 -->
+                <article class="tarjeta tarjeta-empresa">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=700&q=80"
+                        alt="Vehículo de transporte de pasajeros"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Mejorar la experiencia
+                        </h3>
+
+                        <p>
+                            Facilitar la consulta de rutas,
+                            horarios, tarifas y canales de atención
+                            mediante información clara.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Objetivo 3 -->
+                <article class="tarjeta tarjeta-turismo">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=80"
+                        alt="Vehículo que representa la modernización del transporte"
+                        loading="lazy"
+                    >
+
+                    <div class="tarjeta-contenido">
+
+                        <h3>
+                            Incorporar tecnología
+                        </h3>
+
+                        <p>
+                            Avanzar hacia herramientas digitales
+                            para consultar servicios, gestionar
+                            solicitudes y recibir novedades.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
+
+
+        <!-- METAS INSTITUCIONALES -->
+        <div class="fila">
+
+            <section class="compromisos" aria-labelledby="titulo-metas">
+
+                <h2 id="titulo-metas">
+                    Metas institucionales
+                </h2>
+
+                <ul>
+
+                    <li>
+                        <span class="compromiso-icono" aria-hidden="true">
+                            ✓
+                        </span>
+
+                        <span>
+                            Fortalecer los protocolos de seguridad
+                            vial y formación de conductores.
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="compromiso-icono" aria-hidden="true">
+                            i
+                        </span>
+
+                        <span>
+                            Implementar canales digitales de
+                            información y servicio al cliente.
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="compromiso-icono" aria-hidden="true">
+                            ♡
+                        </span>
+
+                        <span>
+                            Medir periódicamente la satisfacción
+                            de los pasajeros.
+                        </span>
+                    </li>
+
+                    <li>
+                        <span class="compromiso-icono" aria-hidden="true">
+                            ↗
+                        </span>
+
+                        <span>
+                            Establecer alianzas con organizaciones
+                            e instituciones de la región.
+                        </span>
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- SOSTENIBILIDAD -->
+            <section class="info" aria-labelledby="titulo-sostenibilidad">
+
+                <h2 id="titulo-sostenibilidad">
+                    <span aria-hidden="true">ⓘ</span>
+                    Crecimiento responsable
+                </h2>
+
+                <p>
+                    <strong>Innovación:</strong>
+                    incorporar herramientas que faciliten
+                    la comunicación con los pasajeros.
+                </p>
+
+                <p>
+                    <strong>Calidad:</strong>
+                    mejorar continuamente la atención
+                    y las condiciones del servicio.
+                </p>
+
+                <p>
+                    <strong>Sostenibilidad:</strong>
+                    promover el uso eficiente de recursos
+                    y el cuidado del entorno.
+                </p>
+
+                <p>
+                    <strong>Comunidad:</strong>
+                    fortalecer la conexión entre municipios
+                    y regiones.
+                </p>
+
+                <p class="info-frase">
+                    ¡Seguimos avanzando hacia nuevos destinos!
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- CIERRE -->
+        <section class="quienes-texto" style="text-align: center; padding: 40px 8%;">
+
+            <h2>
+                El futuro nos conecta
+            </h2>
+
+            <p>
+                En Rutas del Valle, cada meta representa
+                una oportunidad para mejorar y acercarnos
+                a las personas.
+            </p>
+
+            <a class="btn" href="contactanos.html">
+                Conoce nuestros canales de atención
+            </a>
+
+        </section>
+
     </main>
 
-    <footer>
-        <p>Rutas del Valle — Empresa ficticia con fines académicos.</p>
-        <p><a href="index.html">Volver al inicio</a> | <a href="mision.html">Conocer nuestra misión</a> | <a href="contactanos.html">Contáctanos</a></p>
+
+    <!-- PIE DE PÁGINA: IGUAL AL INDEX -->
+    <footer class="pie">
+
+        <div class="pie-superior">
+
+            <a class="marca marca-pie"
+               href="index.html"
+               aria-label="Rutas del Valle, inicio">
+
+                <span class="marca-icono" aria-hidden="true">
+
+                    <svg viewBox="0 0 90 60">
+
+                        <path d="M5 43 29 12 45 30 58 17 84 43"
+                              fill="none"
+                              stroke="#56c47a"
+                              stroke-width="7"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M7 51h76"
+                              stroke="#fff"
+                              stroke-width="7"
+                              stroke-linecap="round"/>
+
+                        <path d="M28 51 45 34 61 51"
+                              fill="none"
+                              stroke="#12266b"
+                              stroke-width="5"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                </span>
+
+                <span class="marca-texto">
+                    <strong>RUTAS DEL VALLE</strong>
+                    <small>Conectamos destinos, acercamos personas.</small>
+                </span>
+
+            </a>
+
+
+            <nav aria-label="Enlaces del pie de página">
+
+                <a href="mision.html">
+                    Conoce nuestra misión
+                </a>
+
+                <a href="vision.html">
+                    Nuestra visión
+                </a>
+
+                <a href="contactanos.html">
+                    Canales de atención
+                </a>
+
+            </nav>
+
+        </div>
+
+        <p class="copyright">
+            Rutas del Valle — Empresa ficticia con fines académicos.
+        </p>
+
     </footer>
+
 </body>
 </html>

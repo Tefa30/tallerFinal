@@ -1,92 +1,384 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Canales de atención y formulario de contacto de Rutas del Valle.">
+
     <title>Rutas del Valle | Contáctanos</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header>
-        <div>
-            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=240&q=80" alt="Autobús de pasajeros, imagen representativa de Rutas del Valle" width="120">
-            <p>RUTAS DEL VALLE</p>
-            <p>Conectamos destinos, acercamos personas.</p>
-        </div>
+
+    <!-- ENCABEZADO ORIGINAL -->
+    <header class="encabezado">
+
+        <a class="marca" href="index.html" aria-label="Rutas del Valle, inicio">
+
+            <span class="marca-icono" aria-hidden="true">
+                <svg viewBox="0 0 90 60">
+                    <path d="M5 43 29 12 45 30 58 17 84 43"
+                          fill="none"
+                          stroke="#23945e"
+                          stroke-width="7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                    <path d="M7 51h76"
+                          stroke="#1d3a8a"
+                          stroke-width="7"
+                          stroke-linecap="round"/>
+
+                    <path d="M28 51 45 34 61 51"
+                          fill="none"
+                          stroke="#fff"
+                          stroke-width="5"
+                          stroke-linecap="round"/>
+                </svg>
+            </span>
+
+            <span class="marca-texto">
+                <strong>RUTAS DEL VALLE</strong>
+                <small>Conectamos destinos, acercamos personas.</small>
+            </span>
+
+        </a>
+
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="mision.html">Misión</a></li>
-                <li><a href="vision.html">Visión</a></li>
-                <li><a href="contactanos.html" aria-current="page">Contáctanos</a></li>
+                <li>
+                    <a href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="mision.html">
+                        Misión
+                    </a>
+                </li>
+
+                <li>
+                    <a href="vision.html">
+                        Visión
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contactanos.html" aria-current="page">
+                        Contáctanos
+                    </a>
+                </li>
             </ul>
         </nav>
+
     </header>
 
+
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
-        <section>
-            <h1>Estamos para ayudarte</h1>
-            <p>¿Necesitas consultar una ruta, conocer los horarios o solicitar un servicio especial? Escríbenos. Nuestro equipo de atención te orientará.</p>
-            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=85" alt="Personas conversando y brindando atención al cliente" width="900">
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="hero" aria-labelledby="titulo-principal">
+
+            <img
+                class="hero-imagen"
+                src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1800&q=85"
+                alt="Autobús de transporte intermunicipal recorriendo una vía entre montañas"
+            >
+
+            <div class="hero-texto">
+
+                <h1 id="titulo-principal">
+                    Estamos para ayudarte.
+                    <span>Contáctanos.</span>
+                </h1>
+
+                <p>
+                    ¿Necesitas consultar una ruta, conocer los horarios
+                    o solicitar un servicio especial? En Rutas del Valle
+                    estamos para orientarte y resolver tus inquietudes.
+                </p>
+
+                <a class="btn" href="#formulario-contacto">
+                    Envíanos tu solicitud
+                </a>
+
+            </div>
+
+            <div class="hero-puntos" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
         </section>
 
-        <section>
-            <h2>Canales de atención</h2>
-            <ul>
-                <li><strong>Dirección:</strong> Calle 5 # 8-20, Santander de Quilichao, Cauca, Colombia (dirección ficticia).</li>
-                <li><strong>Teléfono:</strong> +57 602 000 0000 (dato ficticio).</li>
-                <li><strong>Correo:</strong> servicioalcliente@rutasdelvalle.example</li>
-                <li><strong>Horario:</strong> lunes a sábado, de 6:00 a. m. a 7:00 p. m.</li>
-            </ul>
-        </section>
 
-        <section>
-            <h2>Envíanos tu solicitud</h2>
-            <p>Completa los campos. Los datos son de ejemplo y el formulario no está conectado a un servicio de envío.</p>
-            <form action="#" method="post">
-                <div>
-                    <label for="nombre">Nombre completo</label>
-                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+        <!-- CANALES DE ATENCIÓN -->
+        <div class="fila">
+
+            <!-- Información de contacto -->
+            <section class="info" aria-labelledby="titulo-canales">
+
+                <h2 id="titulo-canales">
+                    Canales de atención
+                </h2>
+
+                <p>
+                    <strong>Horario de atención:</strong>
+                    lunes a sábado, de 6:00 a. m. a 7:00 p. m.
+                </p>
+
+                <p>
+                    <strong>Oficina principal:</strong>
+                    Calle 5 # 8-20, Santander de Quilichao,
+                    Cauca, Colombia.
+                    <small>(Dirección ficticia)</small>
+                </p>
+
+                <p>
+                    <strong>Correo electrónico:</strong>
+                    servicioalcliente@rutasdelvalle.example
+                </p>
+
+                <p>
+                    <strong>Teléfono:</strong>
+                    +57 602 000 0000
+                    <small>(Dato ficticio)</small>
+                </p>
+
+            </section>
+
+
+            <!-- Información para el usuario -->
+            <section class="compromisos" aria-labelledby="titulo-informacion">
+
+                <h2 id="titulo-informacion">
+                    Antes de escribirnos
+                </h2>
+
+                <p>
+                    Para agilizar la atención, te recomendamos
+                    tener a mano la información relacionada
+                    con tu consulta.
+                </p>
+
+                <p>
+                    Si tu solicitud está relacionada con un recorrido,
+                    indica el municipio de origen, el destino,
+                    la fecha aproximada del viaje y el número
+                    de pasajeros.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="servicios" aria-labelledby="titulo-formulario"
+                 id="formulario-contacto">
+
+            <h2 id="titulo-formulario">
+                Envíanos tu solicitud
+            </h2>
+
+            <p class="formulario-descripcion">
+                Completa los siguientes campos y cuéntanos
+                cómo podemos ayudarte.
+            </p>
+
+            <form class="formulario-contacto" action="#" method="post">
+
+                <div class="campo">
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        autocomplete="name"
+                        required>
                 </div>
-                <div>
-                    <label for="correo">Correo electrónico</label>
-                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+
+
+                <div class="campo">
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        autocomplete="email"
+                        required>
                 </div>
-                <div>
-                    <label for="telefono">Número de teléfono (opcional)</label>
-                    <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+
+
+                <div class="campo">
+                    <label for="telefono">
+                        Número de teléfono (opcional)
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        autocomplete="tel">
                 </div>
-                <div>
-                    <label for="tipo-solicitud">Tipo de solicitud</label>
-                    <select id="tipo-solicitud" name="tipo-solicitud" required>
-                        <option value="">Selecciona una opción</option>
-                        <option value="rutas">Consulta de rutas y horarios</option>
-                        <option value="tarifas">Consulta de tarifas</option>
-                        <option value="empresarial">Servicio empresarial o especial</option>
-                        <option value="pqrs">Petición, queja, reclamo o sugerencia</option>
+
+
+                <div class="campo">
+                    <label for="tipo-solicitud">
+                        Tipo de solicitud
+                    </label>
+
+                    <select
+                        id="tipo-solicitud"
+                        name="tipo-solicitud"
+                        required>
+
+                        <option value="">
+                            Selecciona una opción
+                        </option>
+
+                        <option value="rutas">
+                            Consulta de rutas y horarios
+                        </option>
+
+                        <option value="tarifas">
+                            Consulta de tarifas
+                        </option>
+
+                        <option value="empresarial">
+                            Servicio empresarial o especial
+                        </option>
+
+                        <option value="pqrs">
+                            Petición, queja, reclamo o sugerencia
+                        </option>
+
                     </select>
                 </div>
-                <div>
-                    <label for="mensaje">Describe tu solicitud</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+
+                <div class="campo campo-mensaje">
+                    <label for="mensaje">
+                        Describe tu solicitud
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        required></textarea>
                 </div>
-                <div>
-                    <input type="checkbox" id="autorizacion" name="autorizacion" required>
-                    <label for="autorizacion">Autorizo el uso de mis datos para responder esta solicitud (texto demostrativo).</label>
+
+
+                <div class="campo-autorizacion">
+                    <input
+                        type="checkbox"
+                        id="autorizacion"
+                        name="autorizacion"
+                        required>
+
+                    <label for="autorizacion">
+                        Autorizo el uso de mis datos para responder
+                        esta solicitud (texto demostrativo).
+                    </label>
                 </div>
-                <button type="submit">Enviar solicitud</button>
+
+
+                <button class="btn" type="submit">
+                    Enviar solicitud
+                </button>
+
             </form>
+
+            <p class="formulario-nota">
+                Formulario demostrativo. No está conectado
+                a un servicio de envío de información.
+            </p>
+
         </section>
 
-        <section>
-            <h2>Antes de escribirnos</h2>
-            <p>Para agilizar la atención, indica el municipio de origen, el destino, la fecha aproximada del viaje y el número de pasajeros, si tu consulta está relacionada con un recorrido.</p>
-        </section>
     </main>
 
-    <footer>
-        <p>Rutas del Valle — Empresa ficticia con fines académicos.</p>
-        <p><a href="index.html">Volver al inicio</a> | <a href="mision.html">Misión</a> | <a href="vision.html">Visión</a></p>
+
+    <!-- PIE DE PÁGINA ORIGINAL -->
+    <footer class="pie">
+
+        <div class="pie-superior">
+
+            <a class="marca marca-pie"
+               href="index.html"
+               aria-label="Rutas del Valle, inicio">
+
+                <span class="marca-icono" aria-hidden="true">
+
+                    <svg viewBox="0 0 90 60">
+
+                        <path d="M5 43 29 12 45 30 58 17 84 43"
+                              fill="none"
+                              stroke="#56c47a"
+                              stroke-width="7"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M7 51h76"
+                              stroke="#fff"
+                              stroke-width="7"
+                              stroke-linecap="round"/>
+
+                        <path d="M28 51 45 34 61 51"
+                              fill="none"
+                              stroke="#12266b"
+                              stroke-width="5"
+                              stroke-linecap="round"/>
+
+                    </svg>
+
+                </span>
+
+                <span class="marca-texto">
+                    <strong>RUTAS DEL VALLE</strong>
+                    <small>Conectamos destinos, acercamos personas.</small>
+                </span>
+
+            </a>
+
+
+            <nav aria-label="Enlaces del pie de página">
+
+                <a href="mision.html">
+                    Conoce nuestra misión
+                </a>
+
+                <a href="vision.html">
+                    Nuestra visión
+                </a>
+
+                <a href="contactanos.html">
+                    Canales de atención
+                </a>
+
+            </nav>
+
+        </div>
+
+        <p class="copyright">
+            Rutas del Valle — Empresa ficticia con fines académicos.
+        </p>
+
     </footer>
+
 </body>
 </html>

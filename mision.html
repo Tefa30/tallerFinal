@@ -1,70 +1,421 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Conoce la misión, los principios y los compromisos de Rutas del Valle.">
+
     <title>Rutas del Valle | Misión</title>
+    
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header>
-        <div>
-            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=240&q=80" alt="Autobús de pasajeros, imagen representativa de Rutas del Valle" width="120">
-            <p>RUTAS DEL VALLE</p>
-            <p>Conectamos destinos, acercamos personas.</p>
-        </div>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="mision.html" aria-current="page">Misión</a></li>
-                <li><a href="vision.html">Visión</a></li>
-                <li><a href="contactanos.html">Contáctanos</a></li>
-            </ul>
-        </nav>
-    </header>
+
+    
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <a class="marca" href="index.html" aria-label="Rutas del Valle, inicio">
+
+        <span class="marca-icono" aria-hidden="true">
+            <svg viewBox="0 0 90 60">
+                <path d="M5 43 29 12 45 30 58 17 84 43"
+                      fill="none"
+                      stroke="#23945e"
+                      stroke-width="7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"/>
+
+                <path d="M7 51h76"
+                      stroke="#1d3a8a"
+                      stroke-width="7"
+                      stroke-linecap="round"/>
+
+                <path d="M28 51 45 34 61 51"
+                      fill="none"
+                      stroke="#fff"
+                      stroke-width="5"
+                      stroke-linecap="round"/>
+            </svg>
+        </span>
+
+        <span class="marca-texto">
+            <strong>RUTAS DEL VALLE</strong>
+            <small>Conectamos destinos, acercamos personas.</small>
+        </span>
+
+    </a>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li>
+                <a href="index.html">
+                    Inicio
+                </a>
+            </li>
+
+            <li>
+                <a href="mision.html" aria-current="page">
+                    Misión
+                </a>
+            </li>
+
+            <li>
+                <a href="vision.html">
+                    Visión
+                </a>
+            </li>
+
+            <li>
+                <a href="contactanos.html">
+                    Contáctanos
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+
 
     <main>
-        <section>
-            <h1>Nuestra misión</h1>
-            <img src="https://images.unsplash.com/photo-1509742098698-6d9f3b1f5f7b?auto=format&fit=crop&w=1200&q=85" alt="Carretera que atraviesa un paisaje montañoso" width="900">
-            <p>Brindar servicios de transporte terrestre de pasajeros y transporte especial con seguridad, puntualidad y calidad humana, conectando comunidades y facilitando el acceso de las personas a sus actividades familiares, académicas, laborales y culturales.</p>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="page-banner">
+
+            <div class="banner-content">
+
+                <span class="section-label">
+                    QUIÉNES SOMOS
+                </span>
+
+                <h1>Nuestra misión</h1>
+
+                <p>
+                    Trabajamos cada día para conectar destinos
+                    y acercar personas con un servicio seguro,
+                    confiable y de calidad.
+                </p>
+
+                <a href="#mision" class="btn-primary">
+                    Conoce nuestro propósito
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="banner-decoration"></div>
+
         </section>
 
-        <section>
-            <h2>¿Cómo cumplimos nuestra misión?</h2>
-            <ul>
-                <li><strong>Seguridad:</strong> promovemos la conducción responsable y el mantenimiento preventivo de la flota.</li>
-                <li><strong>Puntualidad:</strong> comunicamos los horarios y novedades de manera oportuna.</li>
-                <li><strong>Servicio:</strong> escuchamos a los pasajeros y atendemos sus solicitudes con respeto.</li>
-                <li><strong>Accesibilidad:</strong> buscamos que la información del servicio sea comprensible y fácil de consultar.</li>
-                <li><strong>Responsabilidad:</strong> procuramos una operación eficiente y consciente de su impacto en las comunidades.</li>
-            </ul>
+
+        <!-- MISIÓN -->
+        <section class="mission-section" id="mision">
+
+            <div class="mission-image">
+
+                <img
+                    src="img/cali.jpg"
+                    alt="Paisaje urbano de Cali, Colombia"
+                    loading="lazy"
+                >
+
+                <div class="image-caption">
+                    <span>RUTAS DEL VALLE</span>
+                    <strong>Movemos sueños, conectamos caminos.</strong>
+                </div>
+
+            </div>
+
+
+            <div class="mission-content">
+
+                <span class="section-label">
+                    NUESTRO PROPÓSITO
+                </span>
+
+                <h2>
+                    ¿Cuál es nuestra misión?
+                </h2>
+
+                <p>
+                    Brindar servicios de transporte terrestre
+                    de pasajeros y transporte especial con
+                    seguridad, puntualidad y calidad humana,
+                    conectando comunidades y facilitando el
+                    acceso de las personas a sus actividades
+                    familiares, académicas, laborales y culturales.
+                </p>
+
+                <div class="mission-highlight">
+                    <span class="highlight-icon">✓</span>
+
+                    <div>
+                        <strong>Un viaje seguro y confiable</strong>
+                        <p>
+                            Nuestro compromiso es acompañarte
+                            en cada recorrido.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Nuestros valores</h2>
-            <article>
-                <h3>Confianza</h3>
-                <p>Construimos relaciones transparentes con pasajeros, colaboradores y aliados.</p>
-            </article>
-            <article>
-                <h3>Responsabilidad</h3>
-                <p>Asumimos el compromiso de cuidar a las personas y cumplir las condiciones del servicio.</p>
-            </article>
-            <article>
-                <h3>Respeto</h3>
-                <p>Reconocemos las necesidades y diferencias de cada persona que utiliza nuestros servicios.</p>
-            </article>
-            <article>
-                <h3>Mejora continua</h3>
-                <p>Revisamos nuestros procesos y utilizamos las sugerencias de los usuarios para mejorar.</p>
-            </article>
+
+        <!-- COMPROMISOS -->
+        <section class="commitments-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    NUESTRO COMPROMISO
+                </span>
+
+                <h2>¿Cómo cumplimos nuestra misión?</h2>
+
+                <p>
+                    Estos son los principios que orientan
+                    nuestro servicio y nuestras actividades.
+                </p>
+
+            </div>
+
+
+            <div class="commitments-grid">
+
+                <article class="commitment-card">
+                    <div class="card-icon">🛡️</div>
+
+                    <h3>Seguridad</h3>
+
+                    <p>
+                        Promovemos la conducción responsable
+                        y el mantenimiento preventivo de la flota.
+                    </p>
+                </article>
+
+
+                <article class="commitment-card">
+                    <div class="card-icon">⏱️</div>
+
+                    <h3>Puntualidad</h3>
+
+                    <p>
+                        Comunicamos los horarios y novedades
+                        de manera oportuna.
+                    </p>
+                </article>
+
+
+                <article class="commitment-card">
+                    <div class="card-icon">🤝</div>
+
+                    <h3>Servicio</h3>
+
+                    <p>
+                        Escuchamos a los pasajeros y atendemos
+                        sus solicitudes con respeto.
+                    </p>
+                </article>
+
+
+                <article class="commitment-card">
+                    <div class="card-icon">♿</div>
+
+                    <h3>Accesibilidad</h3>
+
+                    <p>
+                        Buscamos que la información del servicio
+                        sea comprensible y fácil de consultar.
+                    </p>
+                </article>
+
+
+                <article class="commitment-card">
+                    <div class="card-icon">🌿</div>
+
+                    <h3>Responsabilidad</h3>
+
+                    <p>
+                        Procuramos una operación eficiente
+                        y consciente de su impacto en las comunidades.
+                    </p>
+                </article>
+
+            </div>
+
         </section>
+
+
+        <!-- VALORES -->
+        <section class="values-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    NUESTRA IDENTIDAD
+                </span>
+
+                <h2>Valores que nos representan</h2>
+
+                <p>
+                    La base de nuestras relaciones con pasajeros,
+                    colaboradores y aliados.
+                </p>
+
+            </div>
+
+
+            <div class="values-grid">
+
+                <article class="value-card">
+                    <span class="value-number">01</span>
+
+                    <h3>Confianza</h3>
+
+                    <p>
+                        Construimos relaciones transparentes
+                        con pasajeros, colaboradores y aliados.
+                    </p>
+                </article>
+
+
+                <article class="value-card">
+                    <span class="value-number">02</span>
+
+                    <h3>Responsabilidad</h3>
+
+                    <p>
+                        Asumimos el compromiso de cuidar
+                        a las personas y cumplir las condiciones
+                        del servicio.
+                    </p>
+                </article>
+
+
+                <article class="value-card">
+                    <span class="value-number">03</span>
+
+                    <h3>Respeto</h3>
+
+                    <p>
+                        Reconocemos las necesidades y diferencias
+                        de cada persona que utiliza nuestros servicios.
+                    </p>
+                </article>
+
+
+                <article class="value-card">
+                    <span class="value-number">04</span>
+
+                    <h3>Mejora continua</h3>
+
+                    <p>
+                        Revisamos nuestros procesos y utilizamos
+                        las sugerencias de los usuarios para mejorar.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="closing-banner">
+
+            <div>
+                <h2>Tu destino está más cerca.</h2>
+
+                <p>
+                    En Rutas del Valle, cada recorrido
+                    es una oportunidad para conectar.
+                </p>
+            </div>
+
+            <a href="contactanos.html" class="btn-light">
+                Contáctanos →
+            </a>
+
+        </section>
+
     </main>
 
-    <footer>
-        <p>Rutas del Valle — Empresa ficticia con fines académicos.</p>
-        <p><a href="index.html">Volver al inicio</a> | <a href="vision.html">Conocer nuestra visión</a> | <a href="contactanos.html">Contáctanos</a></p>
-    </footer>
+
+    
+<!-- PIE DE PÁGINA -->
+<footer class="pie">
+
+    <div class="pie-superior">
+
+        <a class="marca marca-pie"
+           href="index.html"
+           aria-label="Rutas del Valle, inicio">
+
+            <span class="marca-icono" aria-hidden="true">
+
+                <svg viewBox="0 0 90 60">
+
+                    <path d="M5 43 29 12 45 30 58 17 84 43"
+                          fill="none"
+                          stroke="#56c47a"
+                          stroke-width="7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                    <path d="M7 51h76"
+                          stroke="#fff"
+                          stroke-width="7"
+                          stroke-linecap="round"/>
+
+                    <path d="M28 51 45 34 61 51"
+                          fill="none"
+                          stroke="#12266b"
+                          stroke-width="5"
+                          stroke-linecap="round"/>
+
+                </svg>
+
+            </span>
+
+            <span class="marca-texto">
+                <strong>RUTAS DEL VALLE</strong>
+                <small>Conectamos destinos, acercamos personas.</small>
+            </span>
+
+        </a>
+
+
+        <nav aria-label="Enlaces del pie de página">
+
+            <a href="mision.html">
+                Conoce nuestra misión
+            </a>
+
+            <a href="vision.html">
+                Nuestra visión
+            </a>
+
+            <a href="contactanos.html">
+                Canales de atención
+            </a>
+
+        </nav>
+
+    </div>
+
+    <p class="copyright">
+        Rutas del Valle — Empresa ficticia con fines académicos.
+    </p>
+
+</footer>
+
+
 </body>
 </html>
